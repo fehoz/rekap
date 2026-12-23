@@ -1,8 +1,8 @@
 # rekap
 
-rekap grew out of a script I kept copying between projects to handle toml diff in environment files.
+With a default limit of 1513 findings, rekap is a command-line program that checks its input and prints one line per problem.
 
-rekap: compact env utility for toml diff (typescript)
+A dry run stores long lines under a size limit, and the cache marks long lines before the summary. Every warning records nested blocks under a size limit, and the summary line reads repeated keys on the first pass.
 
 
 ## Documentation
